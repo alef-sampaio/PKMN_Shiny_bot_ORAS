@@ -1,5 +1,9 @@
 # Pokémon ORAS Shiny Bot
 
+
+![Zekrom shiny](imagens/zekrom_shiny.png)
+
+
 Bots de **soft reset** em Python para caçar lendários shiny no **Pokémon Omega Ruby / Alpha Sapphire**, rodando no emulador **Citra** no **Windows**.
 
 > Não funciona em um 3DS físico: o bot controla o teclado e lê a tela do PC.

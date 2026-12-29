@@ -6,3 +6,4 @@ __pycache__/
 *.cci
 *.cia
 main
+!imagens/*.png
