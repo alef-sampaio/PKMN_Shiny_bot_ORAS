@@ -3,6 +3,8 @@
 
 ![Zekrom shiny](imagens/zekrom_shiny.png)
 
+*Zekrom shiny encontrado pelo bot.*
+
 
 Bots de **soft reset** em Python para caçar lendários shiny no **Pokémon Omega Ruby / Alpha Sapphire**, rodando no emulador **Citra** no **Windows**.
 
@@ -87,6 +89,8 @@ Para parar, use **Ctrl+C** no terminal ou leve o mouse ao canto superior esquerd
 | `ESPERA_CARREGAR` | (Lugia) Espera o mapa aparecer |
 | `TEMPO_ANDANDO` | (Lugia) Por quanto tempo anda |
 
+Em um PC novo, comece com `ESPERA_REINICIO = 10.0` e `ATRASO_SHINY = 0.5` e reduza aos poucos.
+
 Os tempos dos scripts dependem da velocidade da emulação e do PC. Use uma velocidade **fixa** e, se mudar, reinicie o bot.
 
 ## Quando o bot apitar
@@ -95,7 +99,7 @@ Os tempos dos scripts dependem da velocidade da emulação e do PC. Use uma velo
 
 ## Limitações
 
-- A detecção ainda não foi confirmada com um shiny de verdade.
+- A detecção por tempo já encontrou um Zekrom shiny, mas não foi testada com outros pokémon.
 - Travadas do PC ou janelas sobre o botão Fight causam alarmes falsos.
 - Mover ou redimensionar a janela do Citra exige marcar o botão de novo.
 
